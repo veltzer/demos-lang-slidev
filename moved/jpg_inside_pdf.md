@@ -24,7 +24,7 @@ The problem is that we don't see the entire image or the text under the image
 
 ---
 
-## Slide with currect remote image
+## Slide with correct remote image
 
 This slide contains a JPG image.
 

@@ -50,6 +50,11 @@ src_exclude_dirs = ["moved", "slidev"]
 src_dirs = ["moved", "slidev"]
 args = ["--config", ".rumdl.marp.toml"]
 
+# spell-check the Markdown that rumdl lints (accepted words: .zspell-words)
+[processor.checker.zspell]
+src_dirs = ["moved", "slidev"]
+src_files = ["README.md"]
+
 # ─── json ────────────────────────────────────────────────────────────────────
 
 [processor.checker.ijsonlint]
